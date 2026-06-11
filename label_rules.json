@@ -1,0 +1,179 @@
+[
+  {
+    "label": "bug",
+    "keywords": [
+      "crash",
+      "error",
+      "broken",
+      "fix",
+      "fail",
+      "issue",
+      "bug",
+      "panic",
+      "exception",
+      "wrong",
+      "not working",
+      "doesn't work"
+    ],
+    "score": 3
+  },
+  {
+    "label": "documentation",
+    "keywords": [
+      "docs",
+      "documentation",
+      "readme",
+      "example",
+      "tutorial",
+      "guide",
+      "comment",
+      "docstring",
+      "explain",
+      "describe",
+      "add docs"
+    ],
+    "score": 3
+  },
+  {
+    "label": "feature",
+    "keywords": [
+      "feature",
+      "add",
+      "implement",
+      "new",
+      "enhancement",
+      "capability",
+      "support",
+      "addition",
+      "request",
+      "feature request"
+    ],
+    "score": 3
+  },
+  {
+    "label": "frontend",
+    "keywords": [
+      "ui",
+      "ux",
+      "button",
+      "form",
+      "dialog",
+      "css",
+      "html",
+      "react",
+      "vue",
+      "angular",
+      "frontend",
+      "visual",
+      "display",
+      "component",
+      "interface",
+      "theme",
+      "style"
+    ],
+    "score": 2
+  },
+  {
+    "label": "backend",
+    "keywords": [
+      "api",
+      "server",
+      "backend",
+      "database",
+      "db",
+      "query",
+      "endpoint",
+      "rest",
+      "graphql",
+      "middleware",
+      "authentication",
+      "postgres",
+      "mysql",
+      "mongodb",
+      "redis"
+    ],
+    "score": 2
+  },
+  {
+    "label": "performance",
+    "keywords": [
+      "slow",
+      "performance",
+      "speed",
+      "optimize",
+      "lag",
+      "timeout",
+      "memory",
+      "cpu",
+      "latency",
+      "benchmark"
+    ],
+    "score": 3
+  },
+  {
+    "label": "security",
+    "keywords": [
+      "security",
+      "vulnerability",
+      "xss",
+      "sql injection",
+      "auth",
+      "token",
+      "password",
+      "encrypt",
+      "vulnerable",
+      "cve"
+    ],
+    "score": 3
+  },
+  {
+    "label": "testing",
+    "keywords": [
+      "test",
+      "unit test",
+      "integration test",
+      "e2e",
+      "coverage",
+      "mock",
+      "jest",
+      "mocha",
+      "chai",
+      "pytest"
+    ],
+    "score": 2
+  },
+  {
+    "label": "dependencies",
+    "keywords": [
+      "dependency",
+      "dependencies",
+      "npm",
+      "pip",
+      "maven",
+      "cargo",
+      "go mod",
+      "version",
+      "upgrade",
+      "update"
+    ],
+    "score": 2
+  },
+  {
+    "label": "infra",
+    "keywords": [
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "github actions",
+      "deploy",
+      "infrastructure",
+      "devops",
+      "terraform",
+      "aws",
+      "azure",
+      "gcp",
+      "container"
+    ],
+    "score": 2
+  }
+]
